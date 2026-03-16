@@ -67,7 +67,7 @@ export default function WeighingGame({
 
       <div
         className="relative overflow-hidden rounded-lg border border-gray-300 bg-sky-100"
-        style={{ width: "900px", height: "500px" }}
+        style={{ width: "1400px", height: "700px" }}
       >
         <Image
           src="/assets/background.png"
@@ -78,10 +78,9 @@ export default function WeighingGame({
           priority
         />
 
-        {/* Items on the shelf */}
         <div
-          className="absolute flex items-end gap-6"
-          style={{ bottom: "80px", left: "40px" }}
+          className="absolute flex items-end gap-10"
+          style={{ bottom: "110px", left: "20px" }}
         >
           {items.map((item) => (
             <DraggableItem
@@ -97,10 +96,9 @@ export default function WeighingGame({
           ))}
         </div>
 
-        {/* Scale */}
         <div
           className="absolute"
-          style={{ bottom: "70px", right: "40px" }}
+          style={{ bottom: "130px", right: "120px" }}
           onDragOver={handleDragOver}
           onDrop={(e) => {
             e.preventDefault();

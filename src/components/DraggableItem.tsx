@@ -45,7 +45,7 @@ export default function DraggableItem({
           ${!isCompleted ? "cursor-grab active:cursor-grabbing hover:scale-110" : "cursor-default"}
           ${shouldHide ? "opacity-0 scale-75" : "opacity-100 scale-100"}
         `}
-        style={{ width: "160px", height: "160px" }}
+        style={{ width: "250px", height: "250px" }}
       >
         <Image
           src={item.imgSrc}

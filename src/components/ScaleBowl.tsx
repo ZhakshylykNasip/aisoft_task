@@ -12,14 +12,14 @@ export default function ScaleBowl({ isWeighing, itemImgSrc }: ScaleBowlProps) {
     <div
       className="relative flex flex-col items-center transition-transform ease-in-out"
       style={{
-        transform: `translateY(${isWeighing ? "12px" : "0px"})`,
+        transform: `translateY(${isWeighing ? "14px" : "0px"})`,
         transitionDuration: "0.8s",
-        width: "170px",
+        width: "180px",
         zIndex: 2,
       }}
     >
       {itemImgSrc && (
-        <div className="relative w-20 h-20 -mb-3 z-10">
+        <div className="relative w-32 h-32 -mb-6 z-10">
           <Image
             src={itemImgSrc}
             alt="Item on scale"
@@ -28,7 +28,7 @@ export default function ScaleBowl({ isWeighing, itemImgSrc }: ScaleBowlProps) {
           />
         </div>
       )}
-      <div className="relative w-full" style={{ height: "28px" }}>
+      <div className="relative w-full" style={{ height: "30px" }}>
         <Image
           src="/assets/scale/2.png"
           alt="Bowl"

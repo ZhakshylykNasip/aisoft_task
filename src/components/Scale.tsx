@@ -27,7 +27,7 @@ export default function Scale({
         itemImgSrc={showItem ? itemImgSrc : null}
       />
 
-      <div className="relative" style={{ width: "180px", height: "190px" }}>
+      <div className="relative -mt-0.5" style={{ width: "190px", height: "200px" }}>
         <Image
           src="/assets/scale/1.png"
           alt="Scale"

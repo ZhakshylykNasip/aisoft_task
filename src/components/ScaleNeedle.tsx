@@ -18,10 +18,10 @@ export default function ScaleNeedle({
       className="absolute transition-transform ease-in-out"
       style={{
         left: "50%",
-        top: "12%",
-        width: "8px",
-        height: "72px",
-        marginLeft: "-4px",
+        top: "18%",
+        width: "7px",
+        height: "62px",
+        marginLeft: "-3.5px",
         transformOrigin: "center 100%",
         transform: `rotate(${angle}deg)`,
         transitionDuration: "1.2s",
